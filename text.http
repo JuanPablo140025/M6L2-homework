@@ -1,0 +1,14 @@
+### Prueba 1: Obtener todos los videojuegos (GET)
+GET http://localhost:3000/videojuegos
+
+###
+
+### Prueba 2: Agregar un nuevo videojuego (POST)
+POST http://localhost:3000/videojuegos
+Content-Type: application/json
+
+{
+  "titulo": "Minecraft",
+  "plataforma": "Multiplataforma",
+  "genero": "Sandbox / Supervivencia"
+}
